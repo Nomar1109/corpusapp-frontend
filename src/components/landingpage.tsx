@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
-import Navigation from "./navegation.tsx";
+import Navigation from "./navigation.tsx";
 import HeroSection from "./hero.tsx";
+import ServicesSection from "./services.tsx";
 import TeamSection from "./team.tsx";
 import StatsSection from "./stats.tsx";
 import CTASection from "./cta.tsx";
@@ -74,6 +75,7 @@ const LandingPage = () => {
         setMobileMenuOpen={setMobileMenuOpen}
       />
       <HeroSection />
+      <ServicesSection />
       <TeamSection
         profiles={profiles}
         selectedProfile={selectedProfile}

@@ -30,7 +30,7 @@ const Navigation: React.FC<NavigationProps> = ({
 
           <div className="hidden md:flex items-center gap-8">
             <a
-              href="#servicios"
+              href="#services"
               className="text-white/70 hover:text-white transition-colors"
             >
               Services
@@ -69,7 +69,7 @@ const Navigation: React.FC<NavigationProps> = ({
         {mobileMenuOpen && (
           <div className="md:hidden pt-4 pb-6 space-y-4">
             <a
-              href="#servicios"
+              href="#services"
               className="block text-white/70 hover:text-white transition-colors"
             >
               Servicios
